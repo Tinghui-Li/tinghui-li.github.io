@@ -1,0 +1,10 @@
+@ARTICLE{11755445,
+  author={Li, Bing and Hu, Yan and Li, Tinghui and Zhang, Yinuo and Ma, Wen and Zhou, Yuanfeng and Shen, Yiran},
+  journal={IEEE Transactions on Visualization and Computer Graphics}, 
+  title={CyberSelf: Embodied Self-Distancing for Emotional Support in Virtual Reality}, 
+  year={2026},
+  volume={32},
+  number={11},
+  pages={9065-9074},
+  keywords={Cloning;Distance measurement;Avatars;Employee welfare;Modeling;Speech;Visualization;Reflection;TV;Art;Emotional support;self-distanced reflection;self-representation},
+  doi={10.1109/TVCG.2026.3747451}}
